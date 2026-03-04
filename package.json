@@ -1,0 +1,9 @@
+{
+  "name": "simple-js-project",
+  "version": "1.0.0",
+  "description": "A very simple vanilla JavaScript project scaffold.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
